@@ -1,6 +1,6 @@
 # Lite YouTube
 
-## Joomla Custom Field Plugin
+## Joomla 6 Custom Field Plugin
 
 A privacy-friendly Joomla custom field plugin for embedding YouTube videos. Instead of loading a full YouTube iframe, along with its scripts and third-party connections, as soon as the page opens, the plugin displays a lightweight video preview. This reduces the work the browser has to do, helping pages containing videos load much faster. A connection to YouTube is made only when a visitor chooses to play the video.
 
