@@ -27,10 +27,6 @@ The plugin recognises the following URL formats:
 
 The URLs may use HTTP or HTTPS, and the `www` subdomain is optional where applicable. Additional query parameters are supported. Invalid or unsupported URLs are not rendered.
 
-### Compatibility
-
-Joomla 4.4 and later, including Joomla 5 and Joomla 6.
-
 ### Third-party code
 
 The JavaScript and CSS included with this plugin are from [Paul Irish's Lite YouTube Embed](https://github.com/paulirish/lite-youtube-embed), updated to upstream **v0.4.0** (upstream `main`, commit `2272a112140c7c984452b1a12d10314c4e25ff56`). The files are included in the Joomla plugin and are kept unmodified. The upstream code is licensed under Apache License 2.0; see `LITE-YOUTUBE-EMBED-LICENSE.txt`.
