@@ -29,7 +29,7 @@ The URLs may use HTTP or HTTPS, and the `www` subdomain is optional where applic
 
 ### Creating a new release
 
-1. Update the version number in both `plg_fields_ytlite/ytlite.xml` and `update.xml). The two version numbers must match.
+1. Update the version number in both `plg_fields_ytlite/ytlite.xml` and `update.xml`. The two version numbers must match.
 2. Update the download URL in `update.xml` to use the matching release tag, for example `v2.1.0`.
 3. Commit and push these changes to the `default` branch.
 4. Create and push a Git tag using the same version number, prefixed with `v`:
