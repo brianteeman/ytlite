@@ -24,6 +24,6 @@
         <folder>css</folder>
     </media>
     <updateservers>
-        <server type="extension" priority="1" name="Lite YouTube Update Site">https://raw.githubusercontent.com/brianteeman/ytlite/default/manifest.xml</server>
+        <server type="extension" priority="1" name="Lite YouTube Update Site">https://raw.githubusercontent.com/brianteeman/ytlite/joomla-6/update.xml</server>
     </updateservers>
 </extension>

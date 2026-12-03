@@ -1,0 +1,26 @@
+name: Build and release plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build installable ZIP
+        run: |
+          cd plg_fields_ytlite
+          zip -r ../plg_fields_ytlite.zip .
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: plg_fields_ytlite.zip
