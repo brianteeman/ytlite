@@ -1,16 +1,42 @@
 <?php
+
 /**
- * Custom Fields - Video custom field
+ * @package     Joomla.Plugin
+ * @subpackage  Fields.ytlite
  *
- * @author brian@teeman.net
- * @copyright Copyright (c) 2020
- * @license GNU Public License v2
- * @link https://brian.teeman.net
+ * @copyright   (C) 2026 Brian Teeman
+ * @license     GNU General Public License version 2 or later; see LICENSE.txt
  */
 
+\defined('_JEXEC') or die;
 
-defined('_JEXEC') or die;
+use Joomla\CMS\Extension\PluginInterface;
+use Joomla\CMS\Factory;
+use Joomla\CMS\Plugin\PluginHelper;
+use Joomla\DI\Container;
+use Joomla\DI\ServiceProviderInterface;
+use Joomla\Plugin\Fields\Ytlite\Extension\Ytlite;
 
-class PlgFieldsYtlite extends \Joomla\Component\Fields\Administrator\Plugin\FieldsPlugin
-{
-}
+return new class () implements ServiceProviderInterface {
+    /**
+     * Registers the service provider with a DI container.
+     *
+     * @param   Container  $container  The DI container.
+     *
+     * @return  void
+     */
+    public function register(Container $container)
+    {
+        $container->set(
+            PluginInterface::class,
+            $container->lazy(Ytlite::class, function (Container $container) {
+                $plugin = new Ytlite(
+                    (array) PluginHelper::getPlugin('fields', 'ytlite')
+                );
+                $plugin->setApplication(Factory::getApplication());
+
+                return $plugin;
+            })
+        );
+    }
+};
