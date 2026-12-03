@@ -30,4 +30,4 @@ Joomla 4.4 and later, including Joomla 5 and Joomla 6.
 
 ### Third-party code
 
-The JavaScript and CSS in `media/js` and `media/css` are from [Paul Irish's Lite YouTube Embed](https://github.com/paulirish/lite-youtube-embed). They are retained as the upstream implementation and are not Joomla-specific code.
+The JavaScript and CSS in `media/js` and `media/css` are taken directly from the upstream [Paul Irish Lite YouTube Embed](https://github.com/paulirish/lite-youtube-embed), currently **v0.4.0** (upstream `main`, commit `2272a112140c7c984452b1a12d10314c4e25ff56`). They are kept unmodified so that upstream fixes can be incorporated cleanly. The upstream code is licensed under Apache License 2.0; see `LITE-YOUTUBE-EMBED-LICENSE.txt`.

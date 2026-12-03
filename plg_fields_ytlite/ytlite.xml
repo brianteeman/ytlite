@@ -6,11 +6,12 @@
     <copyright>(c) 2026 Brian Teeman</copyright>
     <authorEmail>brian@teeman.net</authorEmail>
     <authorUrl>https://brian.teeman.net</authorUrl>
-    <version>1.0.4</version>
+    <version>1.0.5</version>
     <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
     <description>PLG_FIELDS_YTLITE_XML_DESCRIPTION</description>
     <namespace path="src">Joomla\Plugin\Fields\Ytlite</namespace>
     <files>
+        <filename>LITE-YOUTUBE-EMBED-LICENSE.txt</filename>
         <folder plugin="ytlite">services</folder>
         <folder>src</folder>
         <folder>tmpl</folder>

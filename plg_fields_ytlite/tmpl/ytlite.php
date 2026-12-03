@@ -42,13 +42,11 @@ $wa = $this->app->getDocument()->getWebAssetManager();
 $wa->registerAndUseStyle('plg_fields_ytlite', 'plg_fields_ytlite/lite-yt-embed.css');
 $wa->registerAndUseScript('plg_fields_ytlite', 'plg_fields_ytlite/lite-yt-embed.js', [], ['defer' => true]);
 
-$thumbnail = 'https://i.ytimg.com/vi/' . rawurlencode($videoId) . '/hqdefault.jpg';
 ?>
 <lite-youtube
     videoid="<?php echo htmlspecialchars($videoId, ENT_QUOTES, 'UTF-8'); ?>"
-    style="background-image: url('<?php echo htmlspecialchars($thumbnail, ENT_QUOTES, 'UTF-8'); ?>');"
 >
-    <button type="button" class="lty-playbtn">
+    <button type="button" class="lyt-playbtn">
         <span class="lyt-visually-hidden"><?php echo Text::_('PLG_FIELDS_YTLITE_PLAY'); ?></span>
     </button>
 </lite-youtube>
